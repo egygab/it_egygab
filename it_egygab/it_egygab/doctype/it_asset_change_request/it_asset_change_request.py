@@ -17,5 +17,5 @@ class ITAssetChangeRequest(Document):
 		_it_asset.status=self.asset_status
 		#print (self.location)
 		_it_asset.save()
-		frappe.db.commit()
+		pass  # v16: removed frappe.db.commit() inside doc hook
 
